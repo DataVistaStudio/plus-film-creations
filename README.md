@@ -9,7 +9,7 @@ Plus Film Creations is a Lebanon-based creative initiative exploring cinema, com
 - **SLD Film Festival** — a project dedicated to the stories and cultural memory of South Lebanon.
 - **Home of Kid Filmmakers** — activities and opportunities for children to explore filmmaking.
 
-The [official website](https://plusfilmcreations.org/) provides Arabic, English and French information. Project dates, film submission periods, venues, festival eligibility and FilmFreeway links are official **only after they appear on the website**.
+The [official website](https://plusfilmcreations.org/) provides Arabic, English and French information. **Official SLD submission platform:** [FilmFreeway — SLDFilmFestival](https://filmfreeway.com/SLDFilmFestival). Film entries for SLD are handled exclusively on FilmFreeway; the Plus Film Creations website is for festival information and press. The SLD website CTA and legacy in-site form require a separate scoped production update; this public reference repository does not deploy the live site. Dates, fees and other details should be checked on the FilmFreeway listing.
 
 ### Quick access · Team and collaborators
 
@@ -18,6 +18,7 @@ The [official website](https://plusfilmcreations.org/) provides Arabic, English 
 | **Team briefing · بوابة الفريق** (AR / EN / FR) | [Read the team plan and choose your role](https://plusfilmcreations.org/team/?lang=ar) |
 | **Public task tracker** | [Current priorities and decisions](https://github.com/DataVistaStudio/plus-film-creations/issues) |
 | **Active SLD Film Festival hub** | [Updates, press and official links](https://plusfilmcreations.org/sld/) |
+| **Official SLD film submission** | [FilmFreeway (exclusive platform)](https://filmfreeway.com/SLDFilmFestival) |
 | **Permanent SLD project dossier** | [About the festival project](https://plusfilmcreations.org/?page=festival&lang=en) |
 | **Plus Film Creations** | [Main website](https://plusfilmcreations.org/) |
 
@@ -42,7 +43,7 @@ This is a public reference repository. **Production source code has not been pub
 | SLD Facebook | [Official Facebook page](https://www.facebook.com/sldfilmfestival) |
 | Project enquiries | [info@plusfilmcreations.org](mailto:info@plusfilmcreations.org) |
 
-**FilmFreeway:** The SLD festival's official profile URL will be linked only after organizer verification. A launch ceremony location is not proof of the planned March 2027 screening venue, and no unverified film-submission deadline or eligibility is implied.
+**FilmFreeway (official SLD profile):** [https://filmfreeway.com/SLDFilmFestival](https://filmfreeway.com/SLDFilmFestival). SLD film entries should use FilmFreeway exclusively. The corresponding live-site CTA and legacy SLD form shutdown are tracked in [Issue #1](https://github.com/DataVistaStudio/plus-film-creations/issues/1). A launch ceremony location is not proof of the March 2027 screening venue; check FilmFreeway for current submission conditions.
 
 Please read our [Security Policy](SECURITY.md) and [Contribution Guidelines](CONTRIBUTING.md). This is a public **information repository only**; full private website source code, participant records and copyrighted media are not included. Changes to this repository do not deploy the production website.
 
